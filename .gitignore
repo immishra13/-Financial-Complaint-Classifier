@@ -1,3 +1,7 @@
 ﻿data/
 *.csv
 __pycache__/
+.venv/
+.runtime/
+.pytest_cache/
+*.py[cod]
