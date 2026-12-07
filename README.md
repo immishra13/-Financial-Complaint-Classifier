@@ -163,6 +163,7 @@ Other useful checks:
 .
 ├── app.py
 ├── src/
+│   ├── __init__.py
 │   ├── analytics.py
 │   ├── config.py
 │   ├── intelligence.py
